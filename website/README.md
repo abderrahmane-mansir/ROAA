@@ -62,8 +62,16 @@ Deployment is automated by `.github/workflows/deploy-website.yml`
 from the project path `https://<user>.github.io/ROAA/` as well as a custom
 domain — no path rewriting needed.
 
-1. **Enable Pages once:** on GitHub, open your fork/repo → *Settings → Pages →
-   Build and deployment → Source: **GitHub Actions***.
+1. **Enable Pages first (required, once):** on GitHub, open the repo →
+   *Settings → Pages → Build and deployment → Source: **GitHub Actions***,
+   then save. This must be done **before** the first workflow run — if the
+   run fails at “Configure Pages” with
+   `HttpError: Not Found … Get Pages site failed`, that 404 simply means
+   Pages is not enabled yet (the workflow’s `enablement` option cannot
+   create the site with the default `GITHUB_TOKEN`; it would need a
+   personal access token with Pages/admin rights). After enabling via
+   Settings, go to *Actions → Deploy ROAA website to GitHub Pages →
+   Re-run all jobs* (or push again) and the same workflow succeeds.
 2. **Push to `main`** (changes under `website/` trigger the workflow), or run
    the workflow manually from the *Actions* tab (*Deploy ROAA website to
    GitHub Pages → Run workflow*).
