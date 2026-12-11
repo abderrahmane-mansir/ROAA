@@ -1,0 +1,1 @@
+Documentation and website content in this repository are provided by the Roaa community unless otherwise stated. A license for source code and assets should be selected and confirmed by the repository maintainers before public release.
