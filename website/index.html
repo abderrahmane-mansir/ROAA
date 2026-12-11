@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="ROAA (رؤى) is a multidisciplinary student community in Morocco where different visions meet — to learn, create, and grow together." />
+    <meta name="theme-color" content="#111110" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Instrument+Serif:ital@0;1&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>ROAA — رؤى · Different visions. Shared possibilities.</title>
+    <script>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <!-- Reusable eye+X mark. Provisional drawing of the described concept —
+         replace the <symbol> contents with the final logo artwork. -->
+    <svg width="0" height="0" aria-hidden="true" style="position: absolute">
+      <defs>
+        <symbol id="roaa-eye" viewBox="0 0 64 40">
+          <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+            <path d="M3 20 C12 8 22 3.5 32 3.5 C42 3.5 52 8 61 20 C52 32 42 36.5 32 36.5 C22 36.5 12 32 3 20 Z" />
+            <circle cx="32" cy="20" r="7.5" />
+            <path d="M28.8 16.8 L35.2 23.2 M35.2 16.8 L28.8 23.2" />
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollProgressBar"></span></div>
+
+    <header class="site-header" id="top">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="ROAA — رؤى, back to top">
+          <svg class="brand-mark" aria-hidden="true"><use href="#roaa-eye" /></svg>
+          <span class="brand-word">ROAA</span>
+          <span class="brand-arabic" lang="ar" dir="rtl">رؤى</span>
+        </a>
+
+        <button
+          class="menu-button"
+          id="menuButton"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+        >
+          <span class="menu-button-label">Menu</span>
+          <span class="menu-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+
+        <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+          <a href="#idea" data-nav-link="idea">The Idea</a>
+          <a href="#perspectives" data-nav-link="perspectives">Perspectives</a>
+          <a href="#pillars" data-nav-link="pillars">Pillars</a>
+          <a href="#explore" data-nav-link="explore">Explore</a>
+          <a href="#cells" data-nav-link="cells">Cells</a>
+          <a class="nav-cta" href="#join" data-nav-link="join">Join <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ================= HERO ================= -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <svg class="hero-cross" viewBox="0 0 1200 800" preserveAspectRatio="none" aria-hidden="true">
+          <line x1="-50" y1="850" x2="1250" y2="-50" />
+          <line x1="-50" y1="-50" x2="1250" y2="850" />
+        </svg>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow reveal">
+              <span class="eyebrow-x" aria-hidden="true">×</span>
+              ROAA <span lang="ar" dir="rtl">رؤى</span> — a multidisciplinary student community · Morocco
+            </p>
+            <h1 id="hero-heading" class="hero-title reveal">
+              Different <em>visions.</em><br />
+              Shared<br />
+              possibilities<span class="hero-title-fullstop">.</span>
+            </h1>
+            <p class="hero-lede reveal">
+              ROAA brings students from different backgrounds, disciplines, and cities
+              into one shared space — to learn from each other, discover their potential,
+              and turn ideas into projects with meaningful impact.
+            </p>
+            <div class="hero-actions reveal">
+              <a class="button button-solid" href="#join">Express interest <span aria-hidden="true">↗</span></a>
+              <a class="button button-ghost" href="#idea">Discover the idea <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+
+          <div class="hero-eye-wrap reveal" aria-hidden="true">
+            <span class="hero-ghost-arabic" lang="ar" dir="rtl">رؤى</span>
+            <svg class="hero-eye" viewBox="0 0 640 380" role="img" aria-label="The ROAA symbol: an eye containing an X">
+              <g class="hero-sightlines">
+                <line x1="320" y1="190" x2="320" y2="6" />
+                <line x1="320" y1="190" x2="634" y2="190" />
+                <line x1="320" y1="190" x2="320" y2="374" />
+                <line x1="320" y1="190" x2="6" y2="190" />
+                <line x1="320" y1="190" x2="542" y2="22" />
+                <line x1="320" y1="190" x2="542" y2="358" />
+                <line x1="320" y1="190" x2="98" y2="358" />
+                <line x1="320" y1="190" x2="98" y2="22" />
+              </g>
+              <path class="hero-eye-outline" d="M16 190 C130 66 246 22 320 22 C394 22 510 66 624 190 C510 314 394 358 320 358 C246 358 130 314 16 190 Z" />
+              <g id="heroPupil" class="hero-pupil">
+                <circle cx="320" cy="190" r="96" />
+                <path d="M262 132 L378 248 M378 132 L262 248" />
+              </g>
+              <circle class="hero-center-dot" cx="320" cy="190" r="5" />
+            </svg>
+            <p class="hero-eye-caption">The eye sees. The X intersects.<br />Perspectives cross — and something new appears.</p>
+          </div>
+        </div>
+
+        <div class="hero-meta" aria-hidden="true">
+          <span>Many visions — one shared space</span>
+          <span class="hero-meta-x">×</span>
+          <span>Learn · Create · Contribute</span>
+          <span class="hero-meta-scroll">Scroll ↓</span>
+        </div>
+      </section>
+
+      <!-- ================= MARQUEE ================= -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Perspectives <b>×</b> Learning <b>×</b> Creation <b>×</b> Connection <b>×</b> Initiative <b>×</b> Impact <b>×</b>&nbsp;</span>
+          <span>Perspectives <b>×</b> Learning <b>×</b> Creation <b>×</b> Connection <b>×</b> Initiative <b>×</b> Impact <b>×</b>&nbsp;</span>
+        </div>
+      </div>
+
+      <!-- ================= THE IDEA ================= -->
+      <section class="section idea" id="idea" aria-labelledby="idea-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">01</span>
+          <p class="section-kicker">The Idea</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <div class="idea-grid">
+          <h2 id="idea-heading" class="idea-title reveal">
+            University should be<br />more than <em>classes</em><br />and <em>exams.</em>
+          </h2>
+
+          <div class="idea-body reveal">
+            <p class="idea-lede">
+              Between lectures and deadlines, students carry far more than coursework:
+              questions, talents, ambitions, and ideas waiting for a place to meet others.
+            </p>
+            <p>
+              ROAA exists to create that place. A space where people from different cities,
+              disciplines, socioeconomic backgrounds, skill levels, and personalities can
+              meet beyond what separates them — communicate, develop, collaborate, and create.
+            </p>
+            <p>
+              Different ways of seeing are not obstacles here. They are the raw material.
+              When perspectives cross, blind spots shrink, and possibilities appear that
+              no one person could have seen alone.
+            </p>
+
+            <figure class="mission-quote">
+              <blockquote>
+                “To create an inclusive, multidisciplinary community that connects students,
+                develops their skills and confidence through shared experiences, and enables
+                ideas to become projects and initiatives with meaningful impact.”
+              </blockquote>
+              <figcaption>— ROAA’s working mission</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PERSPECTIVES ================= -->
+      <section class="section perspectives" id="perspectives" aria-labelledby="perspectives-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">02</span>
+          <p class="section-kicker">Perspectives</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <div class="persp-intro reveal">
+          <h2 id="perspectives-heading">No two people see<br />the same <em>room.</em></h2>
+          <p>
+            Every person arrives with a different angle — a city, a discipline, a skill still
+            becoming, a story that changed how they think. ROAA is built at the intersection
+            of those angles. <span class="hint">(Hover or use Tab to explore each one.)</span>
+          </p>
+        </div>
+
+        <div class="persp-stage reveal">
+          <svg class="persp-lines" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+            <line x1="0" y1="560" x2="1000" y2="0" />
+            <line x1="0" y1="0" x2="1000" y2="560" />
+            <line x1="0" y1="280" x2="1000" y2="280" />
+            <line x1="500" y1="0" x2="500" y2="560" />
+          </svg>
+
+          <ul class="persp-list">
+            <li class="persp-item" style="--x: 15%; --y: 15%">
+              <button type="button" data-readout="Different cities bring different realities, accents, and ways of life — and widen what ‘normal’ can mean.">
+                <span class="persp-node" aria-hidden="true"></span> Different cities
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 71%; --y: 11%">
+              <button type="button" data-readout="An engineering mindset, a literature instinct, a medical eye — disciplines ask different questions of the same problem.">
+                <span class="persp-node" aria-hidden="true"></span> Academic disciplines
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 30%; --y: 72%">
+              <button type="button" data-readout="Skills at every stage: practiced, beginner, hidden. ROAA expects willingness to learn — not a finished portfolio.">
+                <span class="persp-node" aria-hidden="true"></span> Skills in progress
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 74%; --y: 66%">
+              <button type="button" data-readout="Experiences shape judgment. Failure, work, family, travel, faith, doubt — each reframes what sounds possible.">
+                <span class="persp-node" aria-hidden="true"></span> Lived experiences
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 17%; --y: 57%">
+              <button type="button" data-readout="Backgrounds differ — resources, responsibilities, starting lines. Respect for that difference is a founding principle.">
+                <span class="persp-node" aria-hidden="true"></span> Different backgrounds
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 80%; --y: 38%">
+              <button type="button" data-readout="Ambitions point in different directions — research, art, business, community. Direction is welcomed, not ranked.">
+                <span class="persp-node" aria-hidden="true"></span> Different ambitions
+              </button>
+            </li>
+            <li class="persp-item" style="--x: 46%; --y: 86%">
+              <button type="button" data-readout="Quiet observers, bold starters, careful organizers — personalities are forms of contribution, not obstacles.">
+                <span class="persp-node" aria-hidden="true"></span> Different personalities
+              </button>
+            </li>
+          </ul>
+
+          <div class="persp-center" aria-hidden="true">
+            <svg><use href="#roaa-eye" /></svg>
+            <span>Where they meet</span>
+          </div>
+        </div>
+
+        <p class="persp-readout reveal" id="perspReadout" aria-live="polite">
+          When different starting points cross, new directions appear. That crossing is ROAA.
+        </p>
+      </section>
+
+      <!-- ================= PILLARS ================= -->
+      <section class="section pillars" id="pillars" aria-labelledby="pillars-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">03</span>
+          <p class="section-kicker">The Pillars</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <h2 id="pillars-heading" class="section-title reveal">Six commitments,<br />held in <em>common.</em></h2>
+
+        <ol class="pillar-list">
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">01</span>
+            <h3 class="pillar-name">Diversity of perspectives</h3>
+            <p class="pillar-text">Differences are opportunities to broaden understanding — not reasons for division.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">02</span>
+            <h3 class="pillar-name">Human potential</h3>
+            <p class="pillar-text">Talent may be visible, emerging, or still undiscovered. Everyone deserves a fair chance to develop it.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">03</span>
+            <h3 class="pillar-name">Collective growth</h3>
+            <p class="pillar-text">Members learn from one another, exchange knowledge openly, and strengthen each other’s path.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">04</span>
+            <h3 class="pillar-name">Creation &amp; initiative</h3>
+            <p class="pillar-text">Ideas are encouraged to become experiments, activities, projects, and experiences — not just talk.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">05</span>
+            <h3 class="pillar-name">Continuous development</h3>
+            <p class="pillar-text">Participation should build skills, knowledge, confidence, and independence over time.</p>
+          </li>
+          <li class="pillar reveal">
+            <span class="pillar-number" aria-hidden="true">06</span>
+            <h3 class="pillar-name">Meaningful impact</h3>
+            <p class="pillar-text">ROAA seeks to contribute beyond its members — to the faculty and the wider community around it.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ================= WHAT WE EXPLORE ================= -->
+      <section class="section explore" id="explore" aria-labelledby="explore-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">04</span>
+          <p class="section-kicker">What We Explore</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <div class="explore-grid">
+          <div class="explore-sticky reveal">
+            <h2 id="explore-heading">Many fields.<br />One <em>curiosity.</em></h2>
+            <p>
+              ROAA is deliberately multidisciplinary. Themes are explored through activities,
+              projects, and conversations led by members’ interests — starting points, not
+              a fixed curriculum.
+            </p>
+          </div>
+
+          <ul class="explore-list">
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/01</span><span class="explore-name">Education</span><span class="explore-note">Learning together, beyond the syllabus</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/02</span><span class="explore-name">Technology</span><span class="explore-note">Tools, questions, and responsible use</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/03</span><span class="explore-name">Arts &amp; culture</span><span class="explore-note">Expression as a way of seeing</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/04</span><span class="explore-name">Entrepreneurship</span><span class="explore-note">From idea to initiative</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/05</span><span class="explore-name">Social impact</span><span class="explore-note">Service rooted in real needs</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/06</span><span class="explore-name">Personal development</span><span class="explore-note">Confidence, clarity, independence</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/07</span><span class="explore-name">Human connection</span><span class="explore-note">Dialogue across difference</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/08</span><span class="explore-name">Environment</span><span class="explore-note">Care for the shared place</span></li>
+            <li class="reveal"><span class="explore-index" aria-hidden="true">E/09</span><span class="explore-name">Career opportunities</span><span class="explore-note">Pathways explored collectively</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ================= COMMUNITY ================= -->
+      <section class="section community" id="community" aria-labelledby="community-heading" data-section>
+        <div class="section-head section-head-light reveal">
+          <span class="section-index" aria-hidden="true">05</span>
+          <p class="section-kicker">Community</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <h2 id="community-heading" class="community-title reveal">
+          You don’t need to<br />arrive <em>finished.</em>
+        </h2>
+        <p class="community-lede reveal">
+          ROAA is a welcoming, multidisciplinary community for students at every starting point —
+          every city, discipline, skill level, and personality. Curiosity matters more than polish.
+          Willingness to learn, share, and participate matters more than a title.
+        </p>
+
+        <div class="community-principles">
+          <div class="principle reveal">
+            <h3>Effort over ego</h3>
+            <p>Challenge ideas without attacking people. Listen first, revise honestly, credit fairly.</p>
+          </div>
+          <div class="principle reveal">
+            <h3>Contribution over status</h3>
+            <p>Leading, creating, organizing, learning, listening, supporting — every form of showing up counts.</p>
+          </div>
+          <div class="principle reveal">
+            <h3>Openness over gatekeeping</h3>
+            <p>Share knowledge instead of hoarding it. Make room for different voices and confidence levels.</p>
+          </div>
+        </div>
+
+        <p class="community-note reveal">
+          Participation may include open activities welcoming the wider student community, and a
+          committed membership still being shaped by the founding team. Details will be shared
+          openly as they are decided — nothing here is promised beyond that honesty.
+        </p>
+      </section>
+
+      <!-- ================= CELLS ================= -->
+      <section class="section cells" id="cells" aria-labelledby="cells-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">06</span>
+          <p class="section-kicker">Cells — Working Groups</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <div class="cells-intro reveal">
+          <h2 id="cells-heading">How work <em>takes shape.</em></h2>
+          <p>
+            ROAA is being organized around flexible working cells — small groups that coordinate
+            shared responsibilities. <strong>This is a developing structure, not a finalized
+            organization:</strong> cells may collaborate, launch cross-cell project teams, or be
+            reorganized as real needs and member interests become clear.
+          </p>
+        </div>
+
+        <ul class="cell-list">
+          <li class="cell reveal">
+            <span class="cell-code" aria-hidden="true">C.01</span>
+            <h3 class="cell-name">Media &amp; Creative</h3>
+            <p class="cell-scope">Visual design, photography, video, creative direction, identity assets, and documenting ROAA’s activities.</p>
+            <span class="cell-status">Proposed</span>
+          </li>
+          <li class="cell reveal">
+            <span class="cell-code" aria-hidden="true">C.02</span>
+            <h3 class="cell-name">Events &amp; Experiences</h3>
+            <p class="cell-scope">Planning and delivering gatherings, workshops, and activities — logistics and participant experience included.</p>
+            <span class="cell-status">Proposed</span>
+          </li>
+          <li class="cell reveal">
+            <span class="cell-code" aria-hidden="true">C.03</span>
+            <h3 class="cell-name">Communication &amp; Community</h3>
+            <p class="cell-scope">Messaging, social media, public communication, outreach, community engagement, and storytelling.</p>
+            <span class="cell-status">Proposed</span>
+          </li>
+          <li class="cell reveal">
+            <span class="cell-code" aria-hidden="true">C.04</span>
+            <h3 class="cell-name">Projects &amp; Impact</h3>
+            <p class="cell-scope">Developing initiatives, coordinating cross-disciplinary project teams, exploring community needs, and evaluating outcomes.</p>
+            <span class="cell-status">Proposed</span>
+          </li>
+        </ul>
+
+        <p class="cells-note reveal">
+          Members may contribute to more than one cell when capacity allows, and project teams can
+          temporarily bring people from several cells together. Coordination within a cell is a
+          responsibility, not a status.
+        </p>
+      </section>
+
+      <!-- ================= IMPACT ================= -->
+      <section class="section impact" id="impact" aria-labelledby="impact-heading" data-section>
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">07</span>
+          <p class="section-kicker">Impact — The Ambition</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <div class="impact-intro reveal">
+          <h2 id="impact-heading">What ROAA hopes<br />to <em>make possible.</em></h2>
+          <p>
+            ROAA is a founding community, not a finished one. We claim no results yet — only a
+            direction. The ambition is a path members can walk together:
+          </p>
+        </div>
+
+        <ol class="impact-path">
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Discover</h3>
+            <p>Interests, strengths, and possibilities that classes alone rarely reveal.</p>
+          </li>
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Learn</h3>
+            <p>From disciplines, experiences, and people unlike ourselves.</p>
+          </li>
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Develop</h3>
+            <p>Skills and confidence through practice, feedback, and responsibility.</p>
+          </li>
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Collaborate</h3>
+            <p>Across boundaries — where different perspectives become a team’s strength.</p>
+          </li>
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Create</h3>
+            <p>Activities, projects, and experiences that did not exist before.</p>
+          </li>
+          <li class="impact-step reveal">
+            <span class="impact-step-x" aria-hidden="true">×</span>
+            <h3>Contribute</h3>
+            <p>Something of value to the faculty and the wider community.</p>
+          </li>
+        </ol>
+
+        <figure class="vision-quote reveal">
+          <blockquote>
+            “A university and wider community where people from different backgrounds and
+            perspectives can discover their potential, grow together, and turn their visions
+            into meaningful contributions.”
+          </blockquote>
+          <figcaption>— ROAA’s working vision</figcaption>
+        </figure>
+      </section>
+
+      <!-- ================= JOIN ================= -->
+      <section class="section join" id="join" aria-labelledby="join-heading" data-section>
+        <span class="join-ghost" lang="ar" dir="rtl" aria-hidden="true">رؤى</span>
+
+        <div class="section-head reveal">
+          <span class="section-index" aria-hidden="true">08</span>
+          <p class="section-kicker">Join / Contact</p>
+          <span class="section-x" aria-hidden="true">×</span>
+        </div>
+
+        <h2 id="join-heading" class="join-title reveal">See differently.<br />Build <em>together.</em></h2>
+        <p class="join-text reveal">
+          If ROAA’s direction resonates — different perspectives meeting to learn, create, and
+          contribute — express your interest. Whatever your discipline, city, or starting point,
+          there is a place to bring your angle.
+        </p>
+
+        <!-- Filled by src/config.ts via src/main.ts. With nothing configured,
+             an honest “opening soon” state is shown instead of a dead button. -->
+        <div class="join-actions reveal" id="joinActions">
+          <noscript>
+            <p class="join-soon">Our interest form will be linked here. Recruitment details are being prepared by the founding team.</p>
+          </noscript>
+        </div>
+
+        <ul class="join-next reveal">
+          <li><span aria-hidden="true">1</span> Express interest when the form opens</li>
+          <li><span aria-hidden="true">2</span> Learn about the cells and first activities</li>
+          <li><span aria-hidden="true">3</span> Join the founding community as it takes shape</li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer">
+      <div class="footer-top">
+        <a class="footer-brand" href="#top" aria-label="ROAA — رؤى, back to top">
+          <svg class="footer-mark" aria-hidden="true"><use href="#roaa-eye" /></svg>
+          <span class="footer-word">ROAA</span>
+          <span class="footer-arabic" lang="ar" dir="rtl">رؤى</span>
+        </a>
+        <p class="footer-line">Many visions.<br />One shared space.</p>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="#idea">The Idea</a>
+          <a href="#perspectives">Perspectives</a>
+          <a href="#pillars">Pillars</a>
+          <a href="#explore">Explore</a>
+          <a href="#cells">Cells</a>
+          <a href="#join">Join</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> ROAA — رؤى · Student community, Morocco</p>
+        <p class="footer-socials" id="footerSocials" hidden></p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
+

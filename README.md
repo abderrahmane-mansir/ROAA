@@ -18,7 +18,7 @@ Roaa is a student-founded community being built to make university life more mea
 - `projects/` — project proposals and active project documentation.
 - `activities/` — activity plans and archive.
 - `community/` — recruitment, onboarding and non-sensitive member resources.
-- `website/` — website source code (to be built).
+- `website/` — website source code (static Vite site; see `website/README.md` for local dev and GitHub Pages deployment).
 - `prompts/` — AI prompts used to help build or maintain the project.
 
 ## Working principles for this repository
